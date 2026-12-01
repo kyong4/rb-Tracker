@@ -4,6 +4,9 @@ import { Heart, Plus, Sparkles, Trash2 } from 'lucide-react';
 
 
 // Initialize Supabase client for Create React App
+const supabaseUrl = REACT_APP_SUPABASE_URL;
+const supabaseAnonKey = REACT_APP_SUPABASE_ANON_KEY;
+const supabase = createClient(supabaseUrl, supabaseAnonKey);
 
 export default function App() {
   const [matches, setMatches] = useState([]);
