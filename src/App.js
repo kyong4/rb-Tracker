@@ -4,8 +4,8 @@ import { Heart, Plus, Sparkles, Trash2 } from 'lucide-react';
 
 
 // Initialize Supabase client for Create React App
-const supabaseUrl = REACT_APP_SUPABASE_URL;
-const supabaseAnonKey = REACT_APP_SUPABASE_ANON_KEY;
+const supabaseUrl = process.env.REACT_APP_SUPABASE_URL;
+const supabaseAnonKey = process.env.REACT_APP_SUPABASE_ANON_KEY;
 const supabase = createClient(supabaseUrl, supabaseAnonKey);
 
 export default function App() {
@@ -145,7 +145,7 @@ export default function App() {
             <Heart size={16} fill="currentColor" /> Riftbound
           </div>
           <h1 className="text-3xl md:text-4xl font-extrabold text-slate-800">
-            Riftbound Tracker ⚔️
+            Kevin vs Sarah ⚔️
           </h1>
           <p className="text-slate-500 text-sm">BO3 tracker</p>
         </header>
@@ -154,12 +154,12 @@ export default function App() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
 
           <div className="bg-white p-4 rounded-2xl border border-rose-100 shadow-sm text-center">
-            <p className="text-xs text-slate-400 font-bold uppercase">Player 1's Wins</p>
+            <p className="text-xs text-slate-400 font-bold uppercase">Kevin's Wins</p>
             <p className="text-3xl font-extrabold text-indigo-500 mt-1">{userMatchesWins}</p>
           </div>
 
           <div className="bg-white p-4 rounded-2xl border border-rose-100 shadow-sm text-center">
-            <p className="text-xs text-slate-400 font-bold uppercase">Player 2's Wins</p>
+            <p className="text-xs text-slate-400 font-bold uppercase">Sarah's Wins</p>
             <p className="text-3xl font-extrabold text-rose-500 mt-1">{gfMatchesWins}</p>
           </div>
           <div className="bg-white p-4 rounded-2xl border border-rose-100 shadow-sm text-center">
@@ -168,7 +168,7 @@ export default function App() {
           </div>
 
           <div className="bg-white p-4 rounded-2xl border border-rose-100 shadow-sm text-center">
-            <p className="text-xs text-slate-400 font-bold uppercase">P1 win rate 🧂</p>
+            <p className="text-xs text-slate-400 font-bold uppercase">Sarah's Salt Level 🧂</p>
             <p className="text-3xl font-extrabold text-pink-500 mt-1">
               {totalMatches > 0 && userMatchesWins > gfMatchesWins 
                 ? Math.round((userMatchesWins / totalMatches) * 100) 
@@ -185,7 +185,7 @@ export default function App() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold text-slate-500 mb-1">Player1's Deck</label>
+              <label className="block text-xs font-semibold text-slate-500 mb-1">Kevin's Deck</label>
               <input
                 type="text"
                 placeholder="e.g. Sett, Irelia"
@@ -196,7 +196,7 @@ export default function App() {
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-500 mb-1">Player2's Deck</label>
+              <label className="block text-xs font-semibold text-slate-500 mb-1">Sarah's Deck</label>
               <input
                 type="text"
                 placeholder="e.g. Ambessa, Rengar"
@@ -219,8 +219,8 @@ export default function App() {
                   onChange={(e) => setFormData({ ...formData, [gameKey]: e.target.value })}
                   className="w-full px-3 py-2 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-rose-300 text-sm bg-white"
                 >
-                  <option value="User">Player1 Won</option>
-                  <option value="GF">Player2 Won</option>
+                  <option value="User">Kevin Won</option>
+                  <option value="GF">Sarah Won</option>
                   {idx === 2 && <option value="None">Not Played (2-0)</option>}
                   <option value="Draw">Draw</option>
                 </select>
@@ -251,8 +251,8 @@ export default function App() {
                 <thead className="bg-rose-50/50 text-slate-500 text-xs uppercase">
                   <tr>
                     <th className="p-4">Date</th>
-                    <th className="p-4">Player 1's Deck</th>
-                    <th className="p-4">Player 2's Deck</th>
+                    <th className="p-4">Kevin's Deck</th>
+                    <th className="p-4">Sarah's Deck</th>
                     <th className="p-4 text-center">BO3 Score</th>
                     <th className="p-4 text-center">Winner</th>
                     <th className="p-4 text-center">Action</th>
