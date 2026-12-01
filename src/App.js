@@ -145,7 +145,7 @@ export default function App() {
             <Heart size={16} fill="currentColor" /> Riftbound
           </div>
           <h1 className="text-3xl md:text-4xl font-extrabold text-slate-800">
-            Kevin vs Sarah ⚔️
+            Riftbound Tracker ⚔️
           </h1>
           <p className="text-slate-500 text-sm">BO3 tracker</p>
         </header>
@@ -219,8 +219,8 @@ export default function App() {
                   onChange={(e) => setFormData({ ...formData, [gameKey]: e.target.value })}
                   className="w-full px-3 py-2 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-rose-300 text-sm bg-white"
                 >
-                  <option value="User">Kevin Won</option>
-                  <option value="GF">Sarah Won</option>
+                  <option value="User">Player1 Won</option>
+                  <option value="GF">Player2 Won</option>
                   {idx === 2 && <option value="None">Not Played (2-0)</option>}
                   <option value="Draw">Draw</option>
                 </select>
