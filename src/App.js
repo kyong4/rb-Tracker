@@ -154,12 +154,12 @@ export default function App() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
 
           <div className="bg-white p-4 rounded-2xl border border-rose-100 shadow-sm text-center">
-            <p className="text-xs text-slate-400 font-bold uppercase">Kevin's Wins</p>
+            <p className="text-xs text-slate-400 font-bold uppercase">Player 1's Wins</p>
             <p className="text-3xl font-extrabold text-indigo-500 mt-1">{userMatchesWins}</p>
           </div>
 
           <div className="bg-white p-4 rounded-2xl border border-rose-100 shadow-sm text-center">
-            <p className="text-xs text-slate-400 font-bold uppercase">Sarah's Wins</p>
+            <p className="text-xs text-slate-400 font-bold uppercase">Player 2's Wins</p>
             <p className="text-3xl font-extrabold text-rose-500 mt-1">{gfMatchesWins}</p>
           </div>
           <div className="bg-white p-4 rounded-2xl border border-rose-100 shadow-sm text-center">
@@ -168,7 +168,7 @@ export default function App() {
           </div>
 
           <div className="bg-white p-4 rounded-2xl border border-rose-100 shadow-sm text-center">
-            <p className="text-xs text-slate-400 font-bold uppercase">Sarah's Salt Level 🧂</p>
+            <p className="text-xs text-slate-400 font-bold uppercase">P1 win rate 🧂</p>
             <p className="text-3xl font-extrabold text-pink-500 mt-1">
               {totalMatches > 0 && userMatchesWins > gfMatchesWins 
                 ? Math.round((userMatchesWins / totalMatches) * 100) 
@@ -185,7 +185,7 @@ export default function App() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold text-slate-500 mb-1">Kevin's Deck</label>
+              <label className="block text-xs font-semibold text-slate-500 mb-1">Player1's Deck</label>
               <input
                 type="text"
                 placeholder="e.g. Sett, Irelia"
@@ -196,7 +196,7 @@ export default function App() {
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-500 mb-1">Sarah's Deck</label>
+              <label className="block text-xs font-semibold text-slate-500 mb-1">Player2's Deck</label>
               <input
                 type="text"
                 placeholder="e.g. Ambessa, Rengar"
@@ -251,8 +251,8 @@ export default function App() {
                 <thead className="bg-rose-50/50 text-slate-500 text-xs uppercase">
                   <tr>
                     <th className="p-4">Date</th>
-                    <th className="p-4">Kevin's Deck</th>
-                    <th className="p-4">Sarah's Deck</th>
+                    <th className="p-4">Player 1's Deck</th>
+                    <th className="p-4">Player 2's Deck</th>
                     <th className="p-4 text-center">BO3 Score</th>
                     <th className="p-4 text-center">Winner</th>
                     <th className="p-4 text-center">Action</th>
